@@ -15,8 +15,13 @@ export default {
             fontFamily: {
                 sans: ['Figtree', ...defaultTheme.fontFamily.sans],
             },
+            colors: {
+                'foodapp-primary': '#FF5733',
+                'foodapp-secondary': '#FFC107',
+            },
         },
     },
 
     plugins: [forms],
 };
+

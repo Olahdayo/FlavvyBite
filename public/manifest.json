@@ -1,0 +1,35 @@
+{
+    "name": "FlavvyBite - Food Delivery PWA",
+    "short_name": "FlavvyBite",
+    "description": "Order delicious food with our App",
+    "start_url": "/app",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#FF5733",
+    "orientation": "portrait-primary",
+    "categories": ["food", "lifestyle"],
+    "lang": "en",
+    "dir": "ltr",
+    "icons": [
+        {
+            "src": "/images/icon-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "/images/icon-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ],
+    "screenshots": [
+        {
+            "src": "/images/screenshot-mobile.png",
+            "sizes": "390x844",
+            "type": "image/png",
+            "form_factor": "narrow"
+        }
+    ]
+}
